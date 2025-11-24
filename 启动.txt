@@ -1,0 +1,1 @@
+cd '/Users/yuniancong/Desktop/codex/Andrej Karpathy/llm-council-master' && ./start.sh
